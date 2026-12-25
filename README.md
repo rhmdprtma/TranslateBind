@@ -64,19 +64,7 @@ Beberapa fitur seperti clipboard, suara, dan berbagi bergantung pada dukungan br
 
 **GitHub Pages:**
 
-https://rhmdprtma.github.io/NAMA-REPOSITORY/
-
-Ganti `NAMA-REPOSITORY` dengan nama repository GitHub milikmu.
-
-## 📂 Installation
-
-1. Clone atau download repository ini.
-2. Pastikan `index.html` dan `logo.png` berada di lokasi yang sesuai.
-3. Upload file ke repository GitHub.
-4. Buka **Settings → Pages**.
-5. Pilih branch `main` dan folder `/root`.
-6. Simpan pengaturan.
-7. Buka URL GitHub Pages setelah deployment selesai.
+https://rhmdprtma.github.io/TranslateBind/
 
 ## ⚠️ Important Notes
 
